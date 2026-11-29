@@ -1,5 +1,38 @@
 [
   {
+    "city": "İstanbul",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "Kamu Altyapı Hizmeti İhaleleri — İstanbul - ihale.diyosis.com",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "İstanbul Su, elektrik ve gaz dağıtımı gibi kamu altyapı hizmetlerine yönelik ihaleler. EKAP&#x27;tan derlenen güncel kamu ihale ilanları....",
+    "date": "29.11.2026",
+    "added": "2026-11-29"
+  },
+  {
+    "city": "Bursa",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "2026/6 Nilüfer İlçesi Muhtelif Mahallelerde Kanalizasyon Ve Yağmursuyu ...",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "2026/6 Nilüfer İlçesi Muhtelif Mahallelerde Kanalizasyon Ve Yağmursuyu İnşaatı Yapım İşi ihalesi. İdare: Buski- Bursa Su Ve Kanalizasyon İdaresi Genel…...",
+    "date": "29.11.2026",
+    "added": "2026-11-29"
+  },
+  {
+    "city": "İstanbul",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "İSKİ - İstanbul Su ve Kanalizasyon İdaresi Web Sitesi",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "İSKİ&#x27;nin ihale süreçleri ve detaylarına ulaşabileceğiniz sayfa....",
+    "date": "29.11.2026",
+    "added": "2026-11-29"
+  },
+  {
     "city": "Kocaeli",
     "district": "Merkez",
     "type": "Yapım",
