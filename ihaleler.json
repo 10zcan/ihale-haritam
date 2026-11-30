@@ -1,5 +1,27 @@
 [
   {
+    "city": "Trabzon",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "Trabzon İli Muhtelif Mahallelerinde Kanalizasyon Hatları Yapım İşi İhalesi",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "Ekap - Trabzon İli Muhtelif Mahallelerinde Kanalizasyon Hatları Yapım İşi İhalesi, İhale İlanı İle İdari Ve Teknik şartnamelere Erişin....",
+    "date": "30.11.2026",
+    "added": "2026-11-30"
+  },
+  {
+    "city": "Malatya",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "Kırsal İlçelerde İçmesuyu Ve Kanalizasyon Hattı Yapım İşi",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "İhale No: 2026/826922 İhale Konusu: Kırsal İlçelerde İçmesuyu Ve Kanalizasyon Hattı Yapım İşi İhaleyi Düzenleyen Kurum: Malatya Belediyesi Su ve Kanalizasyon İdaresi Genel Müdürlüğü Destek Hizmetleri Dairesi Başkanlığı MASKİ Kazanan Firma: ...",
+    "date": "30.11.2026",
+    "added": "2026-11-30"
+  },
+  {
     "city": "İstanbul",
     "district": "Merkez",
     "type": "Yapım",
