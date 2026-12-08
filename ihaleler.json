@@ -1,5 +1,38 @@
 [
   {
+    "city": "Balıkesir",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "Altyapı Ve Elektrik Dağıtım Şebekesi Yapım İşi İhale Edilecektir ...",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "Altyapı Ve Elektrik Dağıtım Şebekesi Yapım İşi İhale Edilecektir ihalesi. İdare: Balıkesir Gönen Tarıma Dayalı İhtisas Sera Organize Sanayi Bölgesi Müteşebbis…...",
+    "date": "08.12.2026",
+    "added": "2026-12-08"
+  },
+  {
+    "city": "Ankara",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "Serbest Piyasadan Elektrik Enerjisi ve Doğalgaz Alımı İşi",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "Serbest Piyasadan Elektrik Enerjisi ve Doğalgaz Alımı İşi · Türk Akreditasyon Kurumu Genel · ANKARA. İhale tarihi 11.11.2026. Yaklaşık maliyet, teklifler ve şartnameler....",
+    "date": "08.12.2026",
+    "added": "2026-12-08"
+  },
+  {
+    "city": "Ankara",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "Su, Kanalizasyon ve Arıtma İhaleleri 2026 · 323 Güncel İlan",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "Türkiye genelinde 323 güncel su, kanalizasyon ve arıtma ihalesi var, önümüzdeki 7 günde 100 ihale yapılacak. En çok ilan: Ankara (41), İstanbul (37)....",
+    "date": "08.12.2026",
+    "added": "2026-12-08"
+  },
+  {
     "city": "Van",
     "district": "Merkez",
     "type": "Yapım",
@@ -212,7 +245,7 @@
     "city": "Isparta",
     "district": "Merkez",
     "type": "Yapım",
-    "status": "active",
+    "status": "past",
     "title": "İçme suyu İnşaatı ihaleye çıkıyor - Bomba 32 - ISPARTA HABER, Isparta ...",
     "org": "EKAP / Kamu İhale Duyurusu",
     "desc": "İçme suyu İnşaatı ihaleye çıkıyor Yalvaç&#x27;ta yaklaşık 40 yıl önce yapılan ve ekonomik ömrünü tamamladığı için zaman zaman içme suyu sıkıntısı oluşmasına yol açan içme suyu altyapısının yenilenmesi için 6 Mayıs 2026&#x27;da ihaleye çıkıl...",
