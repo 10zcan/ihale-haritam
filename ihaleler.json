@@ -1,5 +1,60 @@
 [
   {
+    "city": "Bartın",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "Bartın&#x27;da Serbest piyasadan elektrik ve doğalgaz enerjisi alımı",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "Bartın Üniversitesi Rektörlüğü ve bağlı birimlerinin serbest piyasadan elektrik ve doğalgaz enerjisi ihtiyacının karşılanması için mal alımı yapılacaktır. 1. Kısım kapsamında orta gerilim 4.110.000 kWh ve alçak gerilim 80.000 kWh elektrik e...",
+    "date": "09.12.2026",
+    "added": "2026-12-09"
+  },
+  {
+    "city": "Antalya",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "Kamu İhaleleri - 2027-2028 Yılı Antalya Doğu İlçelerinde İçme Suyu ve ...",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "REKLAM VERMEK İÇİN BİZİMLE İLETİŞİME GEÇİN! REKLAM VER İHALE ADI: 2027-2028 Yılı Antalya Doğu İlçelerinde İçme Suyu ve Kanalizasyon İmalatlarının Asfalt ve Sathi Kaplama Tamiratlarının Yapılması Yapım İşi KURUM ADI: Antalya Su ve Atıksu İda...",
+    "date": "09.12.2026",
+    "added": "2026-12-09"
+  },
+  {
+    "city": "Denizli",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "İçme Suyu Ve Kanali̇zasyon Hatlari Yapim İşi̇",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "DENİZLİ İLİ SARAYKÖY İLÇESİ DUACILI VE BEYLERBEYİ MAHALLELERİ İÇME SUYU VE KANALİZASYON HATLARI YAPIM İŞİ Denizli İli Sarayköy İlçesi Duacılı ve Beylerbeyi Mahalleleri İçme Suyu ve Kanalizasyon Hatları Yapım İşi yapım işi 4734 sayılı Kamu İ...",
+    "date": "09.12.2026",
+    "added": "2026-12-09"
+  },
+  {
+    "city": "Antalya",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "2027-2028 Yılı Antalya Doğu İlçelerinde İçme Suyu Ve Kanalizasyon ...",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "2027-2028 Yılı Antalya Doğu İlçelerinde İçme Suyu Ve Kanalizasyon İmalatlarının Asfalt Ve Sathi Kaplama Tamiratlarının Yapılması Yapım İşi ihalesi. İdare…...",
+    "date": "09.12.2026",
+    "added": "2026-12-09"
+  },
+  {
+    "city": "Antalya",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "2027-2028 Yili Antalya Doğu İlçeleri̇nde İçmesuyu Ve Kanali̇zasyon ...",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "ANTALYA SU VE ATIKSU İDARESİ GENEL MÜDÜRLÜĞÜ tarafından açılan yapım işi ihalesi. Son teklif tarihi: 6 Ocak 2027. İKN 2026/2407260. Yaklaşık maliyet, şartname ve rakip analizi ihaletahmin.com&#x27;da....",
+    "date": "09.12.2026",
+    "added": "2026-12-09"
+  },
+  {
     "city": "Balıkesir",
     "district": "Merkez",
     "type": "Yapım",
