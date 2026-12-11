@@ -1,5 +1,60 @@
 [
   {
+    "city": "Karabük",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "İçme suyu depoları yapım işi - ilan.gov.tr",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "Karabük İli Merkez Ve 5 İlçe Muhtelif Köylere İçme Suyu Depoları Yapım İşi yapım işi 4734 sayılı Kamu İhale Kanununun 19 uncu maddesine göre açık ihale usulü ile ihale edilecek olup, teklifler sadece elektronik ortamda EKAP üzerinden alınac...",
+    "date": "11.12.2026",
+    "added": "2026-12-11"
+  },
+  {
+    "city": "Düzce",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "T.C. Düzce Valiliği - Paşakonağı Köyü İçme Suyu Şebeke Hattı Yapım İşi ...",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "Paşakonağı Köyü İçme Suyu Şebeke Hattı Yapım İşi Kesinleşen İhale İlanı...",
+    "date": "11.12.2026",
+    "added": "2026-12-11"
+  },
+  {
+    "city": "Ankara",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "Akçakiraz (Elazığ) Kısmi Kanalizasyon İnşaatı Yapım İşi",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "Akçakiraz (Elazığ) Kısmi Kanalizasyon İnşaatı Yapım İşi · İller Bankası Anonim Şirketi Genel · ANKARA. İhale tarihi 12.10.2026. Yaklaşık maliyet, teklifler ve şartnameler....",
+    "date": "11.12.2026",
+    "added": "2026-12-11"
+  },
+  {
+    "city": "Adana",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "Kanalizasyon Hattı Bakım Onarım ve İnşaatı Yapım İşi",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "ADANA İLİ SARIÇAM VE YÜREĞİR İLÇELERİ MUHTELİF MAHALLE VE SOKAKLARI KANALİZASYON HATTI BAKIM ONARIM VE İNŞAATI YAPIM İŞİ yapım işi 4734 sayılı Kamu İhale Kanununun 19 uncu maddesine göre açık ihale usulü ile ihale edilecek olup, teklifler s...",
+    "date": "11.12.2026",
+    "added": "2026-12-11"
+  },
+  {
+    "city": "Ardahan",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "Hanak (Ardahan) Avcilar Mahall...",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "Hanak (Ardahan) Avcılar Mahallesi Kanalizasyon İnşaatı Yapım İşi yapım işi 4734 sayılı Kamu İhale Kanununun 19 uncu maddesine göre açık ihale usulü ile ihale edilecek olup, teklifler sadece elektronik ortamda EKAP üzerinden alınacaktır....",
+    "date": "11.12.2026",
+    "added": "2026-12-11"
+  },
+  {
     "city": "Denizli",
     "district": "Merkez",
     "type": "Yapım",
@@ -289,7 +344,7 @@
     "city": "Batman",
     "district": "Merkez",
     "type": "Yapım",
-    "status": "active",
+    "status": "past",
     "title": "İhale Portalı",
     "org": "EKAP / Kamu İhale Duyurusu",
     "desc": "BATMAN BÖLGE KOORDİNATÖRLÜĞÜ AP-2 PARK SAHA PERSONEL TAŞIMA HİZMET ALIMI...",
