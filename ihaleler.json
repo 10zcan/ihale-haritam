@@ -1,5 +1,38 @@
 [
   {
+    "city": "Kocaeli",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "İHALELER | ISU Genel Müdürlüğü",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "İHALELER - ISU Genel Müdürlüğü KOCAELİ SU VE KANALİZASYON İDARESİ GENEL MÜDÜRLÜĞÜNDEN İLAN Genel Müdürlüğümüzün hizmet sahasında yer alan ilçelerde hizmetlerin kesintisiz yürütülmesi için &quot; Kullanılmış Su Sayaçlarının Yeni Su Sayaçları...",
+    "date": "18.12.2026",
+    "added": "2026-12-18"
+  },
+  {
+    "city": "Mersin",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "Mersin İli, Tarsus ve Çamlıyayla İlçelerindeki İdaremize… | Mersin ...",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "MERSİN SU VE KANALİZASYON İDARESİ GENEL MÜDÜRLÜĞÜ tarafından açılan yapım işi ihalesi. Son teklif tarihi: 13 Ocak 2027. İKN 2026/2441745. Yaklaşık maliyet, şartname ve rakip analizi ihaletahmin.com&#x27;da....",
+    "date": "18.12.2026",
+    "added": "2026-12-18"
+  },
+  {
+    "city": "Mersin",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "Mersin İli, Tarsus ve Çamlıyayla İlçelerinde… | Mersin ihale ilanı ...",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "MERSİN SU VE KANALİZASYON İDARESİ GENEL MÜDÜRLÜĞÜ bünyesinde açılan yapım işi ihalesi. Teklifler 13 Ocak 2027 tarihine kadar veriliyor. İKN 2026/2441745. İlan metnine ve şartname dosyalarına ihalearama.com üzerinden ulaşın. İdarenin EKAP&#x...",
+    "date": "18.12.2026",
+    "added": "2026-12-18"
+  },
+  {
     "city": "Hatay",
     "district": "Merkez",
     "type": "Yapım",
@@ -410,7 +443,7 @@
     "city": "Kırşehir",
     "district": "Merkez",
     "type": "Yapım",
-    "status": "active",
+    "status": "past",
     "title": "SU VE KANALİZASYON ALTYAPISI YAPIM İŞİ | Kırşehir Belediyesi",
     "org": "EKAP / Kamu İhale Duyurusu",
     "desc": "SU VE KANALİZASYON ALTYAPISI YAPIM İŞİ Anasayfa İhaleler SU VE KANALİZASYON ALTYAPISI YAPIM İŞİ İhale Tarihi 10.09.2026 - 10:00...",
@@ -421,7 +454,7 @@
     "city": "Adıyaman",
     "district": "Merkez",
     "type": "Yapım",
-    "status": "active",
+    "status": "past",
     "title": "Besni (Adıyaman) Kanalizasyon...",
     "org": "EKAP / Kamu İhale Duyurusu",
     "desc": "Besni (Adıyaman) Kanalizasyon ve Yağmursuyu Şebeke Yapım İşi İhale Yayını Başlangıç-Bitiş Tarihi: 28/09/2026 - 30/10/2026 ANASAYFA Besni (Adıyaman) Kanalizasyon ve Yağmursuyu Şebeke Yapım İşi...",
