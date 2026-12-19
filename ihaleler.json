@@ -1,5 +1,27 @@
 [
   {
+    "city": "Bursa",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "Bursa&#x27;da altyapı için dev ihale: İçme suyu hatları 720 günde ...",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "BUSKİ, Bursa&#x27;nın farklı mahallelerinde içme suyu isale hattı için 16 Eylül 2026&#x27;da açık ihale yapacak. 37 kalemlik iş 720 günde tamamlanacak; yalnız yerli firmalar katılabilecek....",
+    "date": "19.12.2026",
+    "added": "2026-12-19"
+  },
+  {
+    "city": "Ankara",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "Su, Kanalizasyon ve Arıtma İhaleleri 2026 · 380 Güncel İlan",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "Türkiye genelinde 380 güncel su, kanalizasyon ve arıtma ihalesi var, önümüzdeki 7 günde 100 ihale yapılacak. En çok ilan: Ankara (50), İstanbul (31)....",
+    "date": "19.12.2026",
+    "added": "2026-12-19"
+  },
+  {
     "city": "Kocaeli",
     "district": "Merkez",
     "type": "Yapım",
@@ -421,7 +443,7 @@
     "city": "Sivas",
     "district": "Merkez",
     "type": "Yapım",
-    "status": "active",
+    "status": "past",
     "title": "Sivaslı İlçesi Hacım Köyü Ek Kanalizasyon… — Uşak ihalesi",
     "org": "EKAP / Kamu İhale Duyurusu",
     "desc": "Sivaslı İlçesi Hacım Köyü Ek Kanalizasyon İnşaatı Yapım İşi. Uşak İl Özel İdaresi Su ve Kanal Hizmetleri Müdürlüğü · Uşak · Yapım işi. Son teklif: 17.09.2026. EKAP ihale ilanı özeti ve detayları....",
@@ -432,7 +454,7 @@
     "city": "Ankara",
     "district": "Merkez",
     "type": "Yapım",
-    "status": "active",
+    "status": "past",
     "title": "Su, Kanalizasyon ve Arıtma İhaleleri 2026 · 341 Güncel İlan",
     "org": "EKAP / Kamu İhale Duyurusu",
     "desc": "Türkiye genelinde 341 güncel su, kanalizasyon ve arıtma ihalesi var, önümüzdeki 7 günde 100 ihale yapılacak. En çok ilan: Ankara (41), İstanbul (37)....",
