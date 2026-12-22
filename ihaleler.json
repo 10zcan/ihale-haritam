@@ -1,5 +1,16 @@
 [
   {
+    "city": "Elazığ",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "Elazığ Belediyesi Altyapı 2. Bölge Yapım İhalesi Gerçekleştirildi",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "Elazığ&#x27;ın altyapı sorununun çözümü yolunda ikinci büyük adım da atıldı. Elazığ İçme Suyu, Kanalizasyon ve Yağmur Suyu Hattı 2. Bölge Yapım İşi ihalesi gerçekleştirildi....",
+    "date": "22.12.2026",
+    "added": "2026-12-22"
+  },
+  {
     "city": "Bursa",
     "district": "Merkez",
     "type": "Yapım",
