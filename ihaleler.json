@@ -1,5 +1,27 @@
 [
   {
+    "city": "İstanbul",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "Su ve kanalizasyon yok, konut ihalesi var: Kanal İstanbul güzergâhında ...",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "TOKİ, Kanal İstanbul güzergâhındaki Arnavutköy Sazlıbosna&#x27;da toplam 2 bin 441 konut için üç ayrı altyapı ihalesine çıktı. İSKİ&#x27;nin daha önce bölgedeki projelere su ve atık su hizmeti verilmeyeceğini açıklamasına rağmen yapılaşma h...",
+    "date": "23.12.2026",
+    "added": "2026-12-23"
+  },
+  {
+    "city": "Ankara",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "Su, Kanalizasyon ve Arıtma İhaleleri 2026 · 338 Güncel İlan",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "Türkiye genelinde 338 güncel su, kanalizasyon ve arıtma ihalesi var, önümüzdeki 7 günde 100 ihale yapılacak. En çok ilan: Ankara (40), İstanbul (29)....",
+    "date": "23.12.2026",
+    "added": "2026-12-23"
+  },
+  {
     "city": "Elazığ",
     "district": "Merkez",
     "type": "Yapım",
@@ -388,7 +410,7 @@
     "city": "Van",
     "district": "Merkez",
     "type": "Yapım",
-    "status": "active",
+    "status": "past",
     "title": "Silvan Atıksu Arıtma Tesisi Yapım İşi - DİSKİ Genel Müdürlüğü",
     "org": "EKAP / Kamu İhale Duyurusu",
     "desc": "DİYARBAKIR SU VE KANALİZASYON İDARESİ GENEL MÜDÜRLÜĞÜ Formun Altı...",
@@ -399,7 +421,7 @@
     "city": "Ankara",
     "district": "Merkez",
     "type": "Yapım",
-    "status": "active",
+    "status": "past",
     "title": "Su, Kanalizasyon ve Arıtma İhaleleri 2026 · 346 Güncel İlan",
     "org": "EKAP / Kamu İhale Duyurusu",
     "desc": "Türkiye genelinde 346 güncel su, kanalizasyon ve arıtma ihalesi var, önümüzdeki 7 günde 100 ihale yapılacak. En çok ilan: Ankara (40), İstanbul (36)....",
