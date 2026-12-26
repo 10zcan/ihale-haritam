@@ -1,5 +1,27 @@
 [
   {
+    "city": "Samsun",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "Altyapı ve Elektrik Dağıtım Şebekesi Yapım İşi İhale Edilecek",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "Tarım ve Orman Bakanlığının kredi desteği ile Müteşebbis Heyet Başkanlığımızın sorumluluğu altında yapılacak olan, Samsun Bafra (Sera) Tarıma Dayalı İhtisas Organize Sanayi Bölgesi (119,4 Ha.) alanına ait Altyapı ve Elektrik Dağıtım Şebekes...",
+    "date": "26.12.2026",
+    "added": "2026-12-26"
+  },
+  {
+    "city": "Ankara",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "İçme Suyu, Kanalizasyon ve Arıtma İhaleleri 2026",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "24 Aralık 2026 itibarıyla yayında 130 içme suyu, kanalizasyon ve arıtma ihalesi ilanı var. Bunların 31 tanesi son 7 günde eklendi. Önümüzdeki 7 gün içinde 51 ilanın tarihi doluyor. En çok ilan İstanbul, Ankara ve Şanlıurfa illerinde....",
+    "date": "26.12.2026",
+    "added": "2026-12-26"
+  },
+  {
     "city": "İstanbul",
     "district": "Merkez",
     "type": "Yapım",
@@ -311,7 +333,7 @@
     "city": "Denizli",
     "district": "Merkez",
     "type": "Yapım",
-    "status": "active",
+    "status": "past",
     "title": "DENİZLİ Büyükşehir Belediyesi Su ve Kanalizasyon İdaresi Genel Müdürlüğü",
     "org": "EKAP / Kamu İhale Duyurusu",
     "desc": "Denizli İli Sarayköy İlçesi Duacılı ve Beylerbeyi Mahalleleri İçme Suyu ve Kanalizasyon Hatları Yapım İşi...",
