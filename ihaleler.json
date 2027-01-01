@@ -1,5 +1,49 @@
 [
   {
+    "city": "Karabük",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "Elektrik Enerjisi ve Doğalgaz — Karabük ihalesi",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "Bu ihale nedir? Elektrik Enerjisi ve Doğalgaz, Karabük Üniversitesi Rektörlüğü İdari ve Mali İşler Daire Başkanlığı tarafından Karabük ilinde açılan bir Mal alımıdir (İKN 2026/1521894)....",
+    "date": "01.01.2027",
+    "added": "2027-01-01"
+  },
+  {
+    "city": "Ankara",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "Su, Kanalizasyon ve Arıtma İhaleleri 2026 · 367 Güncel İlan",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "Türkiye genelinde 367 güncel su, kanalizasyon ve arıtma ihalesi var, önümüzdeki 7 günde 100 ihale yapılacak. En çok ilan: Ankara (34), İstanbul (31)....",
+    "date": "01.01.2027",
+    "added": "2027-01-01"
+  },
+  {
+    "city": "Mersin",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "Viranşehir Kanalizasyon Kollektör Hattı 1 Etap Rehabilitasyonu Yapım İşi",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "2026/2497691 İKN&#x27;li yapım ihalesi. Mersin · MERSİN SU VE KANALİZASYON İDARESİ GENEL MÜDÜRLÜĞÜ. İhale tarihi: 11 Ocak 2027 10:30. Teklif öncesi bağımsız maliyet analizi alın....",
+    "date": "01.01.2027",
+    "added": "2027-01-01"
+  },
+  {
+    "city": "Van",
+    "district": "Merkez",
+    "type": "Yapım",
+    "status": "active",
+    "title": "Kanalizasyon, içme suyu ve yağmur suyu hattı yapım işi ihale edilecek",
+    "org": "EKAP / Kamu İhale Duyurusu",
+    "desc": "İlan detayları için sayfayı ziyaret edin. 5- Ekonomik açıdan en avantajlı teklif sadece fiyat esasına göre belirlenecektir. 6- İhaleye sadece yerli istekliler katılabilecektir. 7- İhaleye teklif verecek olanların, EKAP hesabına giriş yapara...",
+    "date": "01.01.2027",
+    "added": "2027-01-01"
+  },
+  {
     "city": "İstanbul",
     "district": "Merkez",
     "type": "Yapım",
@@ -278,7 +322,7 @@
     "city": "Edirne",
     "district": "Merkez",
     "type": "Yapım",
-    "status": "active",
+    "status": "past",
     "title": "Karaağaç (Edirne) Kanalizasyon Terfi Hattı İnşaatı Yapım İşi - İller ...",
     "org": "EKAP / Kamu İhale Duyurusu",
     "desc": "Karaağaç (Edirne) Kanalizasyon Terfi Hattı İnşaatı Yapım İşi ihalesi. İdare: İller Bankası Anonim Şirketi Genel Müdürlüğü - Yatırım Koordinasyon Dairesi…...",
@@ -289,7 +333,7 @@
     "city": "Ankara",
     "district": "Merkez",
     "type": "Yapım",
-    "status": "active",
+    "status": "past",
     "title": "Su, Kanalizasyon ve Arıtma İhaleleri 2026 · 412 Güncel İlan",
     "org": "EKAP / Kamu İhale Duyurusu",
     "desc": "Türkiye genelinde 412 güncel su, kanalizasyon ve arıtma ihalesi var, önümüzdeki 7 günde 100 ihale yapılacak. En çok ilan: İstanbul (52), Ankara (51)....",
